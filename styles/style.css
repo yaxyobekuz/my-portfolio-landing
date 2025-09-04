@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1326px;
+  width: 100%;
+  padding: 0px 20px;
+  margin: 0px auto;
+}
+
+@font-face {
+  font-family: "Palatino Linotype", serif;
+  src: url("../fonts/palatinolinotype.ttf") format(".ttf");
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+}
